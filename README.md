@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Nixpkgs PR Reviews
 
 This repository documents my work reviewing and testing pull requests in the Nixpkgs repository.
@@ -34,3 +35,7 @@ This repository documents my work reviewing and testing pull requests in the Nix
 
 ### Notes
 - Helped understand runtime behavior beyond build success
+=======
+# Nixpkgs-review
+My learning about nixpkgs and contributions
+>>>>>>> 6001b7a7eaa367050bf0a2e332efd018a5f346b9
