@@ -22,6 +22,9 @@ This repository documents my work reviewing and testing pull requests in the Nix
 ### Notes
 - No major issues affecting functionality
 
+![Error Screenshot](Images/1.png)
+
+
 ---
 
 ## 📌 PR #503383 — maddy (0.8.2 → 0.9.0)
