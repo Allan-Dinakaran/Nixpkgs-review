@@ -40,6 +40,3 @@ This repository documents my work reviewing and testing pull requests in the Nix
 
 ![Error Screenshot 2](Images/2.png)
 =======
-# Nixpkgs-review
-My learning about nixpkgs and contributions
->>>>>>> 6001b7a7eaa367050bf0a2e332efd018a5f346b9
